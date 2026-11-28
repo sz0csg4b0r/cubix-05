@@ -1,0 +1,16 @@
+{
+  "name": "05_feladat_session",
+  "version": "1.0.0",
+  "author": "SZG",
+  "description": "cubix-bekuldendo-session",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "express-session": "^1.18.0"
+  }
+}
